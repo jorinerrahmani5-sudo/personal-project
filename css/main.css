@@ -151,7 +151,10 @@ header{
     font-family:'Cormorant Garamond', serif;
 }
 
-
+.card h3 a {
+    color: black;
+    text-decoration: none;
+}
 
 /* FEATURE SECTION */
 

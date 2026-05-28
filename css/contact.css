@@ -1,0 +1,253 @@
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ROOT COLORS */
+
+:root{
+    --gold:#d4af37;
+    --dark:#0d0d0d;
+    --card:#161616;
+    --gray:#bdbdbd;
+}
+
+/* BODY */
+
+body{
+    background:var(--dark);
+    color:white;
+    font-family:'Montserrat',sans-serif;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    padding:25px 8%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+
+    background:rgba(0,0,0,0.45);
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    font-size:2rem;
+    color:var(--gold);
+    font-family:'Cormorant Garamond',serif;
+    letter-spacing:3px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+    font-size:0.95rem;
+}
+
+nav ul li a:hover{
+    color:var(--gold);
+}
+
+/* PAGE HEADER */
+
+.page-header{
+    height:55vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.75)),
+    url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=1600&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+}
+
+.page-header h1{
+    font-size:5rem;
+    font-family:'Cormorant Garamond',serif;
+    letter-spacing:2px;
+}
+
+/* CONTACT SECTION */
+
+.contact{
+    padding:120px 8%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* CONTACT BOX */
+
+.contact-box{
+    width:100%;
+    max-width:750px;
+
+    background:var(--card);
+
+    padding:60px;
+
+    border:1px solid #222;
+
+    transition:0.4s;
+}
+
+.contact-box:hover{
+    border-color:var(--gold);
+}
+
+/* TITLE */
+
+.contact-box h2{
+    font-size:3rem;
+    margin-bottom:35px;
+
+    color:var(--gold);
+
+    font-family:'Cormorant Garamond',serif;
+}
+
+/* FORM */
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+/* INPUTS */
+
+input,
+textarea{
+    width:100%;
+
+    padding:18px;
+
+    background:#0f0f0f;
+
+    border:1px solid #333;
+
+    color:white;
+
+    font-size:1rem;
+
+    outline:none;
+
+    transition:0.3s;
+}
+
+/* TEXTAREA */
+
+textarea{
+    height:180px;
+    resize:none;
+}
+
+/* FOCUS EFFECT */
+
+input:focus,
+textarea:focus{
+    border-color:var(--gold);
+}
+
+/* BUTTON */
+
+.btn{
+    display:inline-block;
+
+    width:fit-content;
+
+    padding:15px 40px;
+
+    border:1px solid var(--gold);
+
+    background:none;
+
+    color:var(--gold);
+
+    text-decoration:none;
+
+    letter-spacing:2px;
+
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+.btn:hover{
+    background:var(--gold);
+    color:black;
+}
+
+/* FOOTER */
+
+footer{
+    padding:60px 8%;
+
+    text-align:center;
+
+    border-top:1px solid #222;
+}
+
+footer h3{
+    font-size:2rem;
+
+    margin-bottom:15px;
+
+    color:var(--gold);
+
+    font-family:'Cormorant Garamond',serif;
+}
+
+footer p{
+    color:#999;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px){
+
+    nav ul{
+        display:none;
+    }
+
+    .page-header h1{
+        font-size:3.5rem;
+    }
+
+    .contact-box{
+        padding:40px 25px;
+    }
+
+    .contact-box h2{
+        font-size:2.5rem;
+    }
+
+}

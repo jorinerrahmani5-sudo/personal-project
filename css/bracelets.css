@@ -15,7 +15,6 @@ body{
   --gold:#d4af37;
 }
 
-/* Navbar */
 
 nav{
   width:100%;
@@ -55,7 +54,6 @@ nav ul li a:hover{
   color:var(--gold);
 }
 
-/* Hero */
 
 .hero{
   height:100vh;
@@ -96,7 +94,6 @@ nav ul li a:hover{
   max-width:500px;
 }
 
-/* Button */
 
 .btn{
   display:inline-block;
@@ -116,7 +113,6 @@ nav ul li a:hover{
   color:black;
 }
 
-/* Products */
 
 .products{
   padding:100px 8%;
@@ -150,7 +146,6 @@ nav ul li a:hover{
   gap:30px;
 }
 
-/* Product Card */
 
 .product-card{
   background:#1b1b1b;
@@ -194,7 +189,6 @@ nav ul li a:hover{
   font-weight:600;
 }
 
-/* Luxury Section */
 
 .luxury{
   padding:120px 8%;
@@ -229,7 +223,6 @@ nav ul li a:hover{
   margin-bottom:35px;
 }
 
-/* Footer */
 
 footer{
   background:#0b0b0b;
@@ -246,7 +239,6 @@ footer p{
   font-size:14px;
 }
 
-/* Responsive */
 
 @media(max-width:768px){
 

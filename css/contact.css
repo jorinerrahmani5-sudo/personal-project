@@ -1,7 +1,5 @@
-/* GOOGLE FONTS */
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
 
-/* RESET */
 
 *{
     margin:0;
@@ -9,7 +7,6 @@
     box-sizing:border-box;
 }
 
-/* ROOT COLORS */
 
 :root{
     --gold:#d4af37;
@@ -18,7 +15,6 @@
     --gray:#bdbdbd;
 }
 
-/* BODY */
 
 body{
     background:var(--dark);
@@ -27,7 +23,6 @@ body{
     overflow-x:hidden;
 }
 
-/* NAVBAR */
 
 nav{
     width:100%;
@@ -70,7 +65,6 @@ nav ul li a:hover{
     color:var(--gold);
 }
 
-/* PAGE HEADER */
 
 .page-header{
     height:55vh;
@@ -94,7 +88,6 @@ nav ul li a:hover{
     letter-spacing:2px;
 }
 
-/* CONTACT SECTION */
 
 .contact{
     padding:120px 8%;
@@ -104,7 +97,6 @@ nav ul li a:hover{
     align-items:center;
 }
 
-/* CONTACT BOX */
 
 .contact-box{
     width:100%;
@@ -123,7 +115,6 @@ nav ul li a:hover{
     border-color:var(--gold);
 }
 
-/* TITLE */
 
 .contact-box h2{
     font-size:3rem;
@@ -134,7 +125,6 @@ nav ul li a:hover{
     font-family:'Cormorant Garamond',serif;
 }
 
-/* FORM */
 
 form{
     display:flex;
@@ -142,7 +132,6 @@ form{
     gap:25px;
 }
 
-/* INPUTS */
 
 input,
 textarea{
@@ -163,21 +152,18 @@ textarea{
     transition:0.3s;
 }
 
-/* TEXTAREA */
 
 textarea{
     height:180px;
     resize:none;
 }
 
-/* FOCUS EFFECT */
 
 input:focus,
 textarea:focus{
     border-color:var(--gold);
 }
 
-/* BUTTON */
 
 .btn{
     display:inline-block;
@@ -206,7 +192,6 @@ textarea:focus{
     color:black;
 }
 
-/* FOOTER */
 
 footer{
     padding:60px 8%;
@@ -230,7 +215,6 @@ footer p{
     color:#999;
 }
 
-/* RESPONSIVE */
 
 @media(max-width:950px){
 
